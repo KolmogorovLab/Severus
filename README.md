@@ -86,7 +86,7 @@ in the `vntrs` folder. See [below](#generating-vntr-annotation) how to generate 
 Without `--control-bam`, only germline variants will be called.
 
 After running, vcf files with somatic and germline(with somatic) calls are available at in the output folder,
-along with complexSV clusters and additional information about SVs. See [below][#breakpoint-graphs] for complexSV cluster outputs.
+along with complexSV clusters and additional information about SVs. See [below](#breakpoint-graphs) for complexSV cluster outputs.
 
 
 ## Inputs and Parameters
@@ -275,7 +275,7 @@ If normal sample is available:
 # To generate phased VCF for ONT R10 data using DeepVariant + Margin
 
 singularity run --nv -B /usr/lib/locale/:/usr/lib/locale/ deepvariant_latest.sif run_deepvariant \
---model_type ONT_R104 
+--model_type ONT_R104 \
 --ref ref.fa \
 --reads normal.bam \
 --output_vcf normal_vcf.vcf \
@@ -305,8 +305,8 @@ For the complete list of the available models, [see](https://github.com/HKU-BAL/
 ```
 # To install Clair3
 
- singularity pull docker://google/deepvariant:latest
- docker pull kishwars/pepper_deepvariant:latest
+ singularity pull docker://hkubal/clair3:latest
+ docker pull hkubal/clair3:latest
  
 # To generate phased VCF using Clair3
 
